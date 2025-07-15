@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/samples/">
+    <Project Path="samples/ChatApp/ChatApp.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/SignalrSpec.Abstractions/SignalrSpec.Abstractions.csproj" />
+    <Project Path="src/SignalrSpec.Cli/SignalrSpec.Cli.csproj" />
+    <Project Path="src/SignalrSpec.CodeGen/SignalrSpec.CodeGen.csproj" />
+    <Project Path="src/SignalrSpec.Fuzzer/SignalrSpec.Fuzzer.csproj" />
+    <Project Path="src/SignalrSpec.Proxy/SignalrSpec.Proxy.csproj" />
+    <Project Path="src/SignalrSpec.SchemaGenerator/SignalrSpec.SchemaGenerator.csproj" />
+    <Project Path="src/SignalrSpec.SchemaVerifier/SignalrSpec.SchemaVerifier.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/SignalrSpec.IntegrationTests/SignalrSpec.IntegrationTests.csproj" />
+    <Project Path="tests/SignalrSpec.Tests/SignalrSpec.Tests.csproj" />
+  </Folder>
+</Solution>

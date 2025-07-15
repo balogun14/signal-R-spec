@@ -1,0 +1,13 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <LangVersion>12</LangVersion>
+    <Authors>signalr-spec contributors</Authors>
+    <PackageProjectUrl>https://github.com/signalr-spec/signalr-spec</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/signalr-spec/signalr-spec.git</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+  </PropertyGroup>
+</Project>
