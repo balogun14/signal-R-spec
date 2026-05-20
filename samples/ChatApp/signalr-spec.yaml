@@ -1,0 +1,56 @@
+hub: ChatHub
+protocol: json
+transport:
+  - websockets
+  - sse
+
+reconnect:
+  strategy: automatic
+  statePreservation:
+    hubSubscriptions: true
+    callbacks: false
+  maxRetries: 3
+
+errors:
+  RateLimit:
+    description: Client exceeded message rate
+    fields:
+      retryAfter:
+        type: integer
+
+  InvalidRoom:
+    description: The specified room does not exist or access is denied
+
+methods:
+  SendMessage:
+    description: Send a message to a room
+    in:
+      roomId: string
+      message: string
+    direction: invoke
+    auth: [Authenticated]
+    tags: [chat, messaging]
+    errors:
+      - RateLimit
+      - InvalidRoom
+
+  JoinRoom:
+    description: Join a room to receive messages
+    in:
+      roomId: string
+    direction: invoke
+    auth: [Authenticated]
+    reconnectState: true
+    errors:
+      - InvalidRoom
+
+  StreamNotifications:
+    description: Subscribe to realtime notifications for a topic
+    in:
+      topic: string
+    out:
+      type: stream
+      items: string
+    direction: streamOut
+    auth: [Authenticated]
+    reconnectState: true
